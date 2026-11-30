@@ -3,8 +3,8 @@
  "boundary_threshold": 0.03,
  "clusters": {
   "0": {
-   "n": 576,
-   "cohesion": 0.108,
+   "n": 577,
+   "cohesion": 0.107,
    "boundary_share": 0.13,
    "keywords": [
     "tariffs",
@@ -32,7 +32,7 @@
    ]
   },
   "1": {
-   "n": 824,
+   "n": 830,
    "cohesion": 0.01,
    "boundary_share": 0.265,
    "keywords": [
@@ -61,7 +61,7 @@
    ]
   },
   "2": {
-   "n": 566,
+   "n": 568,
    "cohesion": 0.151,
    "boundary_share": 0.058,
    "keywords": [
@@ -90,9 +90,9 @@
    ]
   },
   "3": {
-   "n": 265,
+   "n": 266,
    "cohesion": 0.142,
-   "boundary_share": 0.091,
+   "boundary_share": 0.09,
    "keywords": [
     "district court",
     "serve judge",
@@ -120,7 +120,7 @@
   },
   "4": {
    "n": 1517,
-   "cohesion": 0.285,
+   "cohesion": 0.284,
    "boundary_share": 0.036,
    "keywords": [
     "secure",
@@ -148,18 +148,18 @@
    ]
   },
   "5": {
-   "n": 277,
-   "cohesion": 0.14,
-   "boundary_share": 0.079,
+   "n": 281,
+   "cohesion": 0.139,
+   "boundary_share": 0.082,
    "keywords": [
     "white house",
     "ballroom",
     "building",
     "reflecting pool",
-    "construction",
     "washington",
+    "construction",
     "interior",
-    "kennedy center"
+    "park"
    ],
    "exemplars": [
     [
@@ -177,9 +177,9 @@
    ]
   },
   "6": {
-   "n": 466,
+   "n": 467,
    "cohesion": 0.043,
-   "boundary_share": 0.225,
+   "boundary_share": 0.227,
    "keywords": [
     "ice",
     "illegal",
@@ -206,16 +206,16 @@
    ]
   },
   "7": {
-   "n": 1017,
+   "n": 1025,
    "cohesion": 0.0,
-   "boundary_share": 0.242,
+   "boundary_share": 0.24,
    "keywords": [
     "congratulations",
-    "honor",
     "happy",
+    "honor",
     "pleased announce",
-    "god bless",
     "white house",
+    "god bless",
     "wonderful",
     "forward"
    ],
@@ -235,7 +235,7 @@
    ]
   },
   "8": {
-   "n": 721,
+   "n": 725,
    "cohesion": 0.043,
    "boundary_share": 0.221,
    "keywords": [
@@ -245,8 +245,8 @@
     "book",
     "law firms",
     "biden",
-    "salena",
-    "exclusive"
+    "best",
+    "salena"
    ],
    "exemplars": [
     [
@@ -264,7 +264,7 @@
    ]
   },
   "9": {
-   "n": 717,
+   "n": 719,
    "cohesion": 0.02,
    "boundary_share": 0.243,
    "keywords": [

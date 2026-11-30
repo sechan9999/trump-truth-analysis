@@ -1,58 +1,58 @@
 {
  "schema": "message_index_weekly/v1",
- "week": "2026-11-16",
+ "week": "2026-11-23",
  "window_weeks": 4,
  "method_version": "v1.1",
  "gazetteer_version": "v1",
  "matching_rules_version": "v2",
  "labels_version": "v2",
- "collected": "2026-11-23",
- "n_posts_total": 13512,
- "n_posts_analyzed": 6946,
+ "collected": "2026-11-30",
+ "n_posts_total": 13582,
+ "n_posts_analyzed": 6975,
  "silhouette_cosine": 0.105,
  "site": "https://sechan9999.github.io/trump-truth-analysis/",
  "coverage": {
-  "mapped_share": 0.632,
-  "any_state_share": 0.887,
-  "n_endorse_window": 470,
-  "n_mapped_battleground": 297.0
+  "mapped_share": 0.536,
+  "any_state_share": 0.785,
+  "n_endorse_window": 233,
+  "n_mapped_battleground": 125.0
  },
  "small_n": false,
  "states": {
   "AK": {
-   "endorse_share": 0.04,
-   "dem_mention_share": 0.667,
-   "n_endorse": 12.0,
-   "n_dem_mention": 4.0,
-   "z_vs_baseline": 0.94,
-   "rank": 8,
-   "surge": false,
+   "endorse_share": 0.08,
+   "dem_mention_share": 1.0,
+   "n_endorse": 10.0,
+   "n_dem_mention": 1.0,
+   "z_vs_baseline": 2.2,
+   "rank": 5,
+   "surge": true,
    "small_n": false
   },
   "FL": {
-   "endorse_share": 0.259,
+   "endorse_share": 0.088,
    "dem_mention_share": 0.0,
-   "n_endorse": 77.0,
+   "n_endorse": 11.0,
    "n_dem_mention": 0.0,
-   "z_vs_baseline": 0.27,
-   "rank": 2,
+   "z_vs_baseline": -0.45,
+   "rank": 4,
    "surge": false,
    "small_n": false
   },
   "GA": {
-   "endorse_share": 0.061,
+   "endorse_share": 0.144,
    "dem_mention_share": 0.0,
    "n_endorse": 18.0,
    "n_dem_mention": 0.0,
-   "z_vs_baseline": -0.34,
-   "rank": 6,
+   "z_vs_baseline": 0.16,
+   "rank": 2,
    "surge": false,
    "small_n": false
   },
   "IA": {
-   "endorse_share": 0.049,
+   "endorse_share": 0.048,
    "dem_mention_share": 0.0,
-   "n_endorse": 14.5,
+   "n_endorse": 6.0,
    "n_dem_mention": 0.0,
    "z_vs_baseline": -0.12,
    "rank": 7,
@@ -60,81 +60,81 @@
    "small_n": false
   },
   "KS": {
-   "endorse_share": 0.035,
-   "dem_mention_share": 0.167,
-   "n_endorse": 10.5,
-   "n_dem_mention": 1.0,
-   "z_vs_baseline": -0.19,
-   "rank": 9,
+   "endorse_share": 0.032,
+   "dem_mention_share": 0.0,
+   "n_endorse": 4.0,
+   "n_dem_mention": 0.0,
+   "z_vs_baseline": -0.21,
+   "rank": 8,
    "surge": false,
    "small_n": false
   },
   "ME": {
-   "endorse_share": 0.007,
+   "endorse_share": 0.008,
    "dem_mention_share": 0.0,
-   "n_endorse": 2.0,
+   "n_endorse": 1.0,
    "n_dem_mention": 0.0,
-   "z_vs_baseline": -0.08,
-   "rank": 11,
+   "z_vs_baseline": -0.04,
+   "rank": 12,
    "surge": false,
    "small_n": false
   },
   "MI": {
-   "endorse_share": 0.071,
-   "dem_mention_share": 0.167,
-   "n_endorse": 21.0,
-   "n_dem_mention": 1.0,
-   "z_vs_baseline": 0.2,
-   "rank": 3,
+   "endorse_share": 0.056,
+   "dem_mention_share": 0.0,
+   "n_endorse": 7.0,
+   "n_dem_mention": 0.0,
+   "z_vs_baseline": 0.05,
+   "rank": 6,
    "surge": false,
    "small_n": false
   },
   "MN": {
-   "endorse_share": 0.017,
+   "endorse_share": 0.024,
    "dem_mention_share": 0.0,
-   "n_endorse": 5.0,
+   "n_endorse": 3.0,
    "n_dem_mention": 0.0,
-   "z_vs_baseline": -0.24,
-   "rank": 10,
+   "z_vs_baseline": -0.16,
+   "rank": 9,
    "surge": false,
    "small_n": false
   },
   "NC": {
-   "endorse_share": 0.064,
+   "endorse_share": 0.144,
    "dem_mention_share": 0.0,
-   "n_endorse": 19.0,
+   "n_endorse": 18.0,
    "n_dem_mention": 0.0,
-   "z_vs_baseline": -0.44,
-   "rank": 5,
+   "z_vs_baseline": 0.01,
+   "rank": 2,
    "surge": false,
    "small_n": false
   },
   "NH": {
-   "endorse_share": 0.007,
+   "endorse_share": 0.016,
    "dem_mention_share": 0.0,
    "n_endorse": 2.0,
    "n_dem_mention": 0.0,
-   "z_vs_baseline": 0.37,
+   "z_vs_baseline": 1.18,
    "rank": 11,
    "surge": false,
    "small_n": false
   },
   "OH": {
-   "endorse_share": 0.067,
+   "endorse_share": 0.024,
    "dem_mention_share": 0.0,
-   "n_endorse": 20.0,
+   "n_endorse": 3.0,
    "n_dem_mention": 0.0,
-   "z_vs_baseline": -0.18,
-   "rank": 4,
+   "z_vs_baseline": -0.42,
+   "rank": 9,
    "surge": false,
    "small_n": false
   },
   "TX": {
-   "endorse_share": 0.323,
+   "endorse_share": 0.336,
    "dem_mention_share": 0.0,
-   "n_endorse": 96.0,
+   "n_endorse": 42.0,
    "n_dem_mention": 0.0,
-   "z_vs_baseline": 0.53,
+   "z_vs_baseline": 0.59,
    "rank": 1,
    "surge": false,
    "small_n": false
@@ -160,7 +160,7 @@
    "ko": "관세·무역",
    "en": "Tariffs & trade",
    "color": "#1F4FBF",
-   "cohesion": 0.108,
+   "cohesion": 0.107,
    "caution": false,
    "keywords": [
     "tariffs",
@@ -175,7 +175,7 @@
    "ko": "지지 선언",
    "en": "Endorsements",
    "color": "#A16207",
-   "cohesion": 0.285,
+   "cohesion": 0.284,
    "caution": false,
    "keywords": [
     "secure",
@@ -265,14 +265,14 @@
    "ko": "백악관 공사",
    "en": "White House construction",
    "color": "#BE185D",
-   "cohesion": 0.14,
+   "cohesion": 0.139,
    "caution": false,
    "keywords": [
     "white house",
     "ballroom",
     "building",
     "reflecting pool",
-    "construction"
+    "washington"
    ],
    "audit_fit_rate": 0.833
   },
@@ -284,10 +284,10 @@
    "caution": true,
    "keywords": [
     "congratulations",
-    "honor",
     "happy",
+    "honor",
     "pleased announce",
-    "god bless"
+    "white house"
    ],
    "audit_fit_rate": 0.533
   }
@@ -581,16 +581,16 @@
   },
   {
    "month": "2026-11",
-   "tariffs_trade": 8,
-   "media_opponents": 23,
-   "iran_war": 8,
-   "courts_nominations": 7,
+   "tariffs_trade": 9,
+   "media_opponents": 29,
+   "iran_war": 10,
+   "courts_nominations": 8,
    "endorsements": 280,
-   "white_house_construction": 0,
-   "crime_immigration": 6,
-   "thanks_greetings": 27,
-   "shared_headlines": 6,
-   "gop_legislation": 19
+   "white_house_construction": 4,
+   "crime_immigration": 7,
+   "thanks_greetings": 35,
+   "shared_headlines": 10,
+   "gop_legislation": 21
   }
  ],
  "annotations": [
@@ -813,7 +813,7 @@
      8.8,
      10.4,
      3.5,
-     2.1
+     2.2
     ],
     "trump_peak": "2025-04",
     "public": [
@@ -909,7 +909,7 @@
      4.4,
      4.0,
      4.4,
-     1.6
+     1.7
     ],
     "trump_peak": "2025-09",
     "public": [
@@ -1067,7 +1067,7 @@
      6.3,
      8.1,
      4.0,
-     2.1
+     2.4
     ],
     "trump_peak": "2026-04",
     "public": [
@@ -1163,7 +1163,7 @@
      6.3,
      8.1,
      9.7,
-     4.9
+     5.1
     ],
     "trump_peak": "2025-11",
     "public": [
