@@ -1,128 +1,126 @@
 {
- "week": "2026-11-23",
+ "week": "2026-11-30",
  "window_weeks": 4,
  "method_version": "v1.1",
  "gazetteer_version": "v1",
  "matching_rules_version": "v2",
  "generated_from": "https://github.com/sechan9999/trump-truth-analysis",
  "coverage": {
-  "n_endorse_window": 233,
-  "mapped_share": 0.536,
-  "any_state_share": 0.785,
-  "n_mapped_battleground": 125.0,
+  "n_endorse_window": 3,
+  "mapped_share": 0.0,
+  "any_state_share": 0.333,
+  "n_mapped_battleground": 0.0,
   "by_rule": {
-   "none": 108,
-   "state_name": 94,
-   "candidate": 31
+   "none": 3
   }
  },
- "small_n": false,
+ "small_n": true,
  "states": {
   "AK": {
-   "endorse_share": 0.08,
-   "dem_mention_share": 1.0,
-   "n_endorse": 10.0,
-   "n_dem_mention": 1.0,
-   "z_vs_baseline": 2.2,
-   "surge": true,
-   "rank": 5
+   "endorse_share": 0.0,
+   "dem_mention_share": null,
+   "n_endorse": 0.0,
+   "n_dem_mention": 0.0,
+   "z_vs_baseline": -0.34,
+   "surge": false,
+   "rank": 1
   },
   "FL": {
-   "endorse_share": 0.088,
-   "dem_mention_share": 0.0,
-   "n_endorse": 11.0,
+   "endorse_share": 0.0,
+   "dem_mention_share": null,
+   "n_endorse": 0.0,
    "n_dem_mention": 0.0,
-   "z_vs_baseline": -0.45,
+   "z_vs_baseline": -0.82,
    "surge": false,
-   "rank": 4
+   "rank": 1
   },
   "GA": {
-   "endorse_share": 0.144,
-   "dem_mention_share": 0.0,
-   "n_endorse": 18.0,
+   "endorse_share": 0.0,
+   "dem_mention_share": null,
+   "n_endorse": 0.0,
    "n_dem_mention": 0.0,
-   "z_vs_baseline": 0.16,
+   "z_vs_baseline": -0.71,
    "surge": false,
-   "rank": 2
+   "rank": 1
   },
   "IA": {
-   "endorse_share": 0.048,
-   "dem_mention_share": 0.0,
-   "n_endorse": 6.0,
+   "endorse_share": 0.0,
+   "dem_mention_share": null,
+   "n_endorse": 0.0,
    "n_dem_mention": 0.0,
-   "z_vs_baseline": -0.12,
+   "z_vs_baseline": -0.56,
    "surge": false,
-   "rank": 7
+   "rank": 1
   },
   "KS": {
-   "endorse_share": 0.032,
-   "dem_mention_share": 0.0,
-   "n_endorse": 4.0,
+   "endorse_share": 0.0,
+   "dem_mention_share": null,
+   "n_endorse": 0.0,
    "n_dem_mention": 0.0,
-   "z_vs_baseline": -0.21,
+   "z_vs_baseline": -0.39,
    "surge": false,
-   "rank": 8
+   "rank": 1
   },
   "ME": {
-   "endorse_share": 0.008,
-   "dem_mention_share": 0.0,
-   "n_endorse": 1.0,
+   "endorse_share": 0.0,
+   "dem_mention_share": null,
+   "n_endorse": 0.0,
    "n_dem_mention": 0.0,
-   "z_vs_baseline": -0.04,
+   "z_vs_baseline": -0.33,
    "surge": false,
-   "rank": 12
+   "rank": 1
   },
   "MI": {
-   "endorse_share": 0.056,
-   "dem_mention_share": 0.0,
-   "n_endorse": 7.0,
+   "endorse_share": 0.0,
+   "dem_mention_share": null,
+   "n_endorse": 0.0,
    "n_dem_mention": 0.0,
-   "z_vs_baseline": 0.05,
+   "z_vs_baseline": -0.53,
    "surge": false,
-   "rank": 6
+   "rank": 1
   },
   "MN": {
-   "endorse_share": 0.024,
-   "dem_mention_share": 0.0,
-   "n_endorse": 3.0,
-   "n_dem_mention": 0.0,
-   "z_vs_baseline": -0.16,
-   "surge": false,
-   "rank": 9
-  },
-  "NC": {
-   "endorse_share": 0.144,
-   "dem_mention_share": 0.0,
-   "n_endorse": 18.0,
-   "n_dem_mention": 0.0,
-   "z_vs_baseline": 0.01,
-   "surge": false,
-   "rank": 2
-  },
-  "NH": {
-   "endorse_share": 0.016,
-   "dem_mention_share": 0.0,
-   "n_endorse": 2.0,
-   "n_dem_mention": 0.0,
-   "z_vs_baseline": 1.18,
-   "surge": false,
-   "rank": 11
-  },
-  "OH": {
-   "endorse_share": 0.024,
-   "dem_mention_share": 0.0,
-   "n_endorse": 3.0,
+   "endorse_share": 0.0,
+   "dem_mention_share": null,
+   "n_endorse": 0.0,
    "n_dem_mention": 0.0,
    "z_vs_baseline": -0.42,
    "surge": false,
-   "rank": 9
+   "rank": 1
+  },
+  "NC": {
+   "endorse_share": 0.0,
+   "dem_mention_share": null,
+   "n_endorse": 0.0,
+   "n_dem_mention": 0.0,
+   "z_vs_baseline": -0.79,
+   "surge": false,
+   "rank": 1
+  },
+  "NH": {
+   "endorse_share": 0.0,
+   "dem_mention_share": null,
+   "n_endorse": 0.0,
+   "n_dem_mention": 0.0,
+   "z_vs_baseline": -0.23,
+   "surge": false,
+   "rank": 1
+  },
+  "OH": {
+   "endorse_share": 0.0,
+   "dem_mention_share": null,
+   "n_endorse": 0.0,
+   "n_dem_mention": 0.0,
+   "z_vs_baseline": -0.56,
+   "surge": false,
+   "rank": 1
   },
   "TX": {
-   "endorse_share": 0.336,
-   "dem_mention_share": 0.0,
-   "n_endorse": 42.0,
+   "endorse_share": 0.0,
+   "dem_mention_share": null,
+   "n_endorse": 0.0,
    "n_dem_mention": 0.0,
-   "z_vs_baseline": 0.59,
+   "z_vs_baseline": -0.88,
    "surge": false,
    "rank": 1
   }
@@ -225,7 +223,8 @@
    "2026-11-02",
    "2026-11-09",
    "2026-11-16",
-   "2026-11-23"
+   "2026-11-23",
+   "2026-11-30"
   ],
   "endorse_counts": {
    "AK": [
@@ -323,6 +322,7 @@
     1.0,
     2.0,
     10.0,
+    0.0,
     0.0,
     0.0,
     0.0
@@ -424,6 +424,7 @@
     11.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
    "GA": [
@@ -521,6 +522,7 @@
     0.0,
     0.0,
     18.0,
+    0.0,
     0.0,
     0.0,
     0.0
@@ -622,6 +624,7 @@
     6.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
    "KS": [
@@ -719,6 +722,7 @@
     4.0,
     6.5,
     4.0,
+    0.0,
     0.0,
     0.0,
     0.0
@@ -820,6 +824,7 @@
     1.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
    "MI": [
@@ -917,6 +922,7 @@
     3.0,
     14.0,
     7.0,
+    0.0,
     0.0,
     0.0,
     0.0
@@ -1018,6 +1024,7 @@
     3.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
    "NC": [
@@ -1115,6 +1122,7 @@
     2.0,
     1.0,
     18.0,
+    0.0,
     0.0,
     0.0,
     0.0
@@ -1216,6 +1224,7 @@
     2.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
    "OH": [
@@ -1315,6 +1324,7 @@
     3.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
    "TX": [
@@ -1412,6 +1422,7 @@
     0.0,
     54.0,
     42.0,
+    0.0,
     0.0,
     0.0,
     0.0

@@ -1,10 +1,10 @@
 {
- "overall_silhouette": 0.105,
+ "overall_silhouette": 0.104,
  "boundary_threshold": 0.03,
  "clusters": {
   "0": {
-   "n": 577,
-   "cohesion": 0.107,
+   "n": 579,
+   "cohesion": 0.108,
    "boundary_share": 0.13,
    "keywords": [
     "tariffs",
@@ -32,9 +32,9 @@
    ]
   },
   "1": {
-   "n": 830,
+   "n": 835,
    "cohesion": 0.01,
-   "boundary_share": 0.265,
+   "boundary_share": 0.263,
    "keywords": [
     "fake news",
     "york times",
@@ -61,8 +61,8 @@
    ]
   },
   "2": {
-   "n": 568,
-   "cohesion": 0.151,
+   "n": 571,
+   "cohesion": 0.15,
    "boundary_share": 0.058,
    "keywords": [
     "iran",
@@ -90,8 +90,8 @@
    ]
   },
   "3": {
-   "n": 266,
-   "cohesion": 0.142,
+   "n": 268,
+   "cohesion": 0.141,
    "boundary_share": 0.09,
    "keywords": [
     "district court",
@@ -119,9 +119,9 @@
    ]
   },
   "4": {
-   "n": 1517,
-   "cohesion": 0.284,
-   "boundary_share": 0.036,
+   "n": 1518,
+   "cohesion": 0.285,
+   "boundary_share": 0.037,
    "keywords": [
     "secure",
     "endorsement",
@@ -148,9 +148,9 @@
    ]
   },
   "5": {
-   "n": 281,
+   "n": 283,
    "cohesion": 0.139,
-   "boundary_share": 0.082,
+   "boundary_share": 0.081,
    "keywords": [
     "white house",
     "ballroom",
@@ -177,9 +177,9 @@
    ]
   },
   "6": {
-   "n": 467,
-   "cohesion": 0.043,
-   "boundary_share": 0.227,
+   "n": 471,
+   "cohesion": 0.044,
+   "boundary_share": 0.225,
    "keywords": [
     "ice",
     "illegal",
@@ -206,17 +206,17 @@
    ]
   },
   "7": {
-   "n": 1025,
+   "n": 1033,
    "cohesion": 0.0,
-   "boundary_share": 0.24,
+   "boundary_share": 0.239,
    "keywords": [
     "congratulations",
     "happy",
     "honor",
     "pleased announce",
     "white house",
-    "god bless",
     "wonderful",
+    "god bless",
     "forward"
    ],
    "exemplars": [
@@ -235,9 +235,9 @@
    ]
   },
   "8": {
-   "n": 725,
+   "n": 727,
    "cohesion": 0.043,
-   "boundary_share": 0.221,
+   "boundary_share": 0.22,
    "keywords": [
     "administration",
     "elon",
@@ -264,9 +264,9 @@
    ]
   },
   "9": {
-   "n": 719,
+   "n": 722,
    "cohesion": 0.02,
-   "boundary_share": 0.243,
+   "boundary_share": 0.245,
    "keywords": [
     "republicans",
     "democrats",

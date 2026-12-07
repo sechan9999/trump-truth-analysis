@@ -25,7 +25,7 @@
     "maria",
     "attorney",
     "eddie",
-    "zack"
+    "cristian"
    ],
    "examples": [
     [
@@ -149,7 +149,7 @@
     "bibi netanyahu",
     "war",
     "ceasefire",
-    "bless"
+    "god bless"
    ],
    "examples": [
     [
@@ -273,7 +273,7 @@
     "jobs",
     "fake",
     "adam",
-    "wall street"
+    "wall"
    ],
    "examples": [
     [
@@ -426,8 +426,8 @@
     "dc",
     "arrested",
     "veterans",
-    "crime free",
     "free zone",
+    "crime free",
     "chicago"
    ],
    "examples": [
@@ -609,12 +609,12 @@
    "baseline_weekly": 3.5,
    "ratio": 3.1,
    "keywords": [
-    "wish",
     "republican",
     "leaving",
     "numbers",
     "tina peters",
-    "peters sitting"
+    "hard wish",
+    "win winnable"
    ],
    "examples": [
     [
@@ -795,12 +795,12 @@
    "baseline_weekly": 5.5,
    "ratio": 2.5,
    "keywords": [
-    "driven",
-    "court watching",
-    "dow end",
+    "driven tariffs",
     "predicting 100",
-    "hope supreme",
-    "term remember"
+    "watching",
+    "dow end",
+    "end term",
+    "security driven"
    ],
    "examples": [
     [
@@ -924,7 +924,7 @@
     "clarity act",
     "crypto",
     "illness disability",
-    "banks"
+    "order vote"
    ],
    "examples": [
     [
@@ -1046,8 +1046,8 @@
     "iran",
     "strait hormuz",
     "lebanon",
-    "blockade",
     "navy",
+    "blockade",
     "leaders"
    ],
    "examples": [
@@ -1106,11 +1106,11 @@
    "ratio": 2.5,
    "keywords": [
     "birthright citizenship",
-    "tim cook",
     "apple",
-    "gets ammo",
-    "voters iran",
-    "charlie"
+    "tim cook",
+    "liberal polling",
+    "economy retail",
+    "millions dollars"
    ],
    "examples": [
     [
@@ -1198,8 +1198,8 @@
    "baseline_weekly": 8.5,
    "ratio": 4.9,
    "keywords": [
-    "19th vote",
     "tuesday 19th",
+    "19th vote",
     "day tuesday",
     "election day",
     "voting location",
@@ -1356,8 +1356,8 @@
     "cronan",
     "power",
     "slaughter",
-    "jason",
     "greg",
+    "jason",
     "sentencing commission"
    ],
    "examples": [
@@ -1388,8 +1388,8 @@
     "statue",
     "cannons",
     "exhibition",
-    "honoring",
-    "dupont"
+    "rodney",
+    "honoring"
    ],
    "examples": [
     [
@@ -1416,8 +1416,8 @@
    "ratio": 3.9,
    "keywords": [
     "approved given",
-    "dollars disaster",
     "declaration request",
+    "dollars disaster",
     "disaster declaration",
     "attention matter",
     "informed state"
@@ -1446,8 +1446,8 @@
    "baseline_weekly": 5.0,
    "ratio": 3.4,
    "keywords": [
-    "children",
     "micron",
+    "children",
     "accounts",
     "godless communists",
     "threat",
@@ -1480,9 +1480,9 @@
     "pennsylvania",
     "defense",
     "10 billion",
-    "national",
+    "national mall",
     "kicks",
-    "mall"
+    "state fair"
    ],
    "examples": [
     [
@@ -1603,10 +1603,10 @@
    "keywords": [
     "cheaper",
     "darline graham",
-    "tax",
     "senate",
     "counter revolution",
-    "victor"
+    "tax refunds",
+    "hanson"
    ],
    "examples": [
     [
@@ -1664,8 +1664,8 @@
    "ratio": 2.0,
    "keywords": [
     "china",
-    "mayors",
     "copenhaver",
+    "mayors",
     "peng",
     "jim",
     "xi"
