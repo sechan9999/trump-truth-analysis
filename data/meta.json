@@ -1,15 +1,15 @@
 {
   "source": "https://ix.cnn.io/data/truth-social/truth_archive.json",
-  "collected_at": "2026-12-07T04:43:46+00:00",
+  "collected_at": "2026-12-14T11:05:20+00:00",
   "range": [
     "2025-01-20T04:52:26.003000+00:00",
-    "2026-12-07T04:40:02.636000+00:00"
+    "2026-12-10T19:12:15.568000+00:00"
   ],
-  "total": 13683,
+  "total": 13719,
   "by_kind": {
-    "text": 7110,
-    "media_only": 3844,
-    "retruth": 1442,
-    "link_only": 1287
+    "text": 7129,
+    "media_only": 3850,
+    "retruth": 1452,
+    "link_only": 1288
   }
 }

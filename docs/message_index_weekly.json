@@ -1,20 +1,20 @@
 {
  "schema": "message_index_weekly/v1",
- "week": "2026-11-30",
+ "week": "2026-12-07",
  "window_weeks": 4,
  "method_version": "v1.1",
  "gazetteer_version": "v1",
  "matching_rules_version": "v2",
  "labels_version": "v2",
- "collected": "2026-12-07",
- "n_posts_total": 13683,
- "n_posts_analyzed": 7007,
+ "collected": "2026-12-14",
+ "n_posts_total": 13719,
+ "n_posts_analyzed": 7026,
  "silhouette_cosine": 0.104,
  "site": "https://sechan9999.github.io/trump-truth-analysis/",
  "coverage": {
   "mapped_share": 0.0,
-  "any_state_share": 0.333,
-  "n_endorse_window": 3,
+  "any_state_share": 0.6,
+  "n_endorse_window": 5,
   "n_mapped_battleground": 0.0
  },
  "small_n": true,
@@ -145,7 +145,7 @@
    "ko": "이란·전쟁 외교",
    "en": "Iran & war diplomacy",
    "color": "#0F766E",
-   "cohesion": 0.15,
+   "cohesion": 0.149,
    "caution": false,
    "keywords": [
     "iran",
@@ -220,7 +220,7 @@
    "ko": "범죄·이민 단속",
    "en": "Crime & immigration",
    "color": "#B91C1C",
-   "cohesion": 0.044,
+   "cohesion": 0.043,
    "caution": true,
    "keywords": [
     "ice",
@@ -594,16 +594,16 @@
   },
   {
    "month": "2026-12",
-   "tariffs_trade": 2,
-   "media_opponents": 5,
-   "iran_war": 2,
-   "courts_nominations": 2,
-   "endorsements": 1,
-   "white_house_construction": 2,
-   "crime_immigration": 4,
-   "thanks_greetings": 8,
-   "shared_headlines": 2,
-   "gop_legislation": 3
+   "tariffs_trade": 3,
+   "media_opponents": 8,
+   "iran_war": 4,
+   "courts_nominations": 3,
+   "endorsements": 4,
+   "white_house_construction": 3,
+   "crime_immigration": 5,
+   "thanks_greetings": 10,
+   "shared_headlines": 3,
+   "gop_legislation": 7
   }
  ],
  "annotations": [
@@ -683,8 +683,8 @@
    "keywords": [
     "cheaper",
     "darline graham",
-    "senate",
-    "counter revolution"
+    "tax",
+    "senate"
    ]
   },
   {
@@ -829,7 +829,7 @@
      10.4,
      3.5,
      2.2,
-     6.5
+     6.0
     ],
     "trump_peak": "2025-04",
     "public": [
@@ -928,7 +928,7 @@
      4.0,
      4.4,
      1.7,
-     12.9
+     10.0
     ],
     "trump_peak": "2025-09",
     "public": [
@@ -1091,7 +1091,7 @@
      8.1,
      4.0,
      2.7,
-     6.5
+     8.0
     ],
     "trump_peak": "2026-04",
     "public": [
@@ -1190,7 +1190,7 @@
      8.1,
      9.7,
      5.1,
-     9.7
+     14.0
     ],
     "trump_peak": "2025-11",
     "public": [
